@@ -22,7 +22,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata = {
-  title: 'PulseGrid — Executive Admin Dashboard',
+  title: 'NexaPulse — Executive Admin Dashboard',
   description:
     'Real-time revenue, acquisition velocity, and order health telemetry.',
 };

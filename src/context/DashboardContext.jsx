@@ -107,7 +107,7 @@ export function DashboardProvider({ children }) {
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.download = `pulsegrid-orders-${range.toLowerCase()}.csv`;
+    link.download = `nexapulse-orders-${range.toLowerCase()}.csv`;
     link.click();
     URL.revokeObjectURL(url);
     showToast('Exported orders CSV');

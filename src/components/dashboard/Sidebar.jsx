@@ -73,21 +73,21 @@ export default function Sidebar() {
           onClick={closeMobile}
           className="flex items-center gap-3 overflow-hidden"
         >
-          <div className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-400 via-teal-500 to-cyan-500 text-slate-950 shadow-lg shadow-emerald-500/25">
+          <div className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-violet-500 via-fuchsia-500 to-indigo-500 text-white shadow-lg shadow-violet-500/25">
             <Command className="h-4 w-4 stroke-[2.4]" />
           </div>
           {!collapsed && (
             <div className="flex flex-col">
               <div className="flex items-center gap-1.5">
                 <span className="font-display text-sm font-bold tracking-tight text-foreground">
-                  PulseGrid
+                  NexaPulse
                 </span>
                 <span className="rounded-md bg-primary/15 px-1.5 py-0.5 font-mono text-[9px] font-bold uppercase tracking-wider text-primary ring-1 ring-primary/25">
-                  Next
+                  Pro
                 </span>
               </div>
               <span className="text-[11px] font-medium text-muted-foreground">
-                Executive Telemetry
+                Command Center
               </span>
             </div>
           )}
@@ -203,8 +203,8 @@ export default function Sidebar() {
             <p className="mt-1.5 text-[11px] leading-relaxed text-muted-foreground">
               99.98% uptime across 12 global nodes.
             </p>
-            <div className="mt-2.5 flex items-center gap-1.5 font-mono text-[10px] text-emerald-400">
-              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
+            <div className="mt-2.5 flex items-center gap-1.5 font-mono text-[10px] text-violet-400">
+              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-violet-400" />
               All pipelines healthy
             </div>
           </div>

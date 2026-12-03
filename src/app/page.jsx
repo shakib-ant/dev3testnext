@@ -24,8 +24,8 @@ export default function OverviewPage() {
     <>
       {/* Executive Hero Header */}
       <section className="surface-card relative overflow-hidden p-5 sm:p-6">
-        <div className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-primary/15 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-24 left-1/3 h-48 w-48 rounded-full bg-cyan-500/10 blur-3xl" />
+        <div className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-primary/18 blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-24 left-1/3 h-48 w-48 rounded-full bg-fuchsia-500/12 blur-3xl" />
 
         <div className="relative flex flex-col justify-between gap-5 lg:flex-row lg:items-center">
           <div>
@@ -34,7 +34,7 @@ export default function OverviewPage() {
               Telemetry Live · {range} Window
             </div>
             <h2 className="mt-2.5 font-display text-xl font-bold tracking-tight text-foreground sm:text-2xl">
-              Welcome back, Dr. Samdani
+              Welcome back, Alex Mercer
             </h2>
             <p className="mt-1 text-xs text-muted-foreground sm:text-sm">
               Real-time revenue, acquisition velocity, and order health across

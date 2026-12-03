@@ -4,48 +4,48 @@
 
 @layer base {
   :root {
-    --background: 224 38% 4.5%;
+    --background: 232 35% 5%;
     --foreground: 210 20% 98%;
-    --card: 224 30% 7.2%;
+    --card: 232 28% 8.5%;
     --card-foreground: 210 20% 98%;
-    --popover: 224 30% 9%;
+    --popover: 232 28% 10%;
     --popover-foreground: 210 20% 98%;
-    --primary: 158 82% 42%;
-    --primary-foreground: 160 100% 98%;
-    --secondary: 222 22% 13%;
+    --primary: 258 90% 66%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 232 22% 14%;
     --secondary-foreground: 210 20% 96%;
-    --muted: 222 22% 12%;
-    --muted-foreground: 215 16% 62%;
-    --accent: 222 22% 15%;
+    --muted: 232 22% 13%;
+    --muted-foreground: 220 15% 64%;
+    --accent: 232 22% 16%;
     --accent-foreground: 210 20% 98%;
-    --destructive: 0 72% 54%;
+    --destructive: 350 80% 58%;
     --destructive-foreground: 0 0% 98%;
-    --border: 222 20% 14.5%;
-    --input: 222 20% 16%;
-    --ring: 158 82% 42%;
+    --border: 232 22% 16%;
+    --input: 232 22% 18%;
+    --ring: 258 90% 66%;
     --radius: 1rem;
   }
 
   .light {
-    --background: 214 32% 96.5%;
-    --foreground: 224 32% 10%;
+    --background: 225 30% 97%;
+    --foreground: 232 32% 10%;
     --card: 0 0% 100%;
-    --card-foreground: 224 32% 10%;
+    --card-foreground: 232 32% 10%;
     --popover: 0 0% 100%;
-    --popover-foreground: 224 32% 10%;
-    --primary: 160 84% 34%;
+    --popover-foreground: 232 32% 10%;
+    --primary: 258 82% 54%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 214 22% 93%;
-    --secondary-foreground: 224 26% 16%;
-    --muted: 214 22% 94%;
-    --muted-foreground: 215 16% 42%;
-    --accent: 214 22% 91%;
-    --accent-foreground: 224 26% 14%;
-    --destructive: 0 84% 56%;
+    --secondary: 225 22% 93%;
+    --secondary-foreground: 232 26% 16%;
+    --muted: 225 22% 94%;
+    --muted-foreground: 220 15% 44%;
+    --accent: 225 22% 91%;
+    --accent-foreground: 232 26% 14%;
+    --destructive: 350 84% 56%;
     --destructive-foreground: 0 0% 98%;
-    --border: 214 20% 88%;
-    --input: 214 20% 88%;
-    --ring: 160 84% 34%;
+    --border: 225 20% 88%;
+    --input: 225 20% 88%;
+    --ring: 258 82% 54%;
   }
 }
 

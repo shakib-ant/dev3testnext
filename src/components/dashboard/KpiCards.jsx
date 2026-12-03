@@ -14,23 +14,23 @@ import { cn } from '@/lib/utils';
 const METRIC_META = {
   revenue: {
     icon: DollarSign,
-    accent: 'text-emerald-400 border-emerald-500/25 bg-emerald-500/10',
-    glow: 'from-emerald-500/15',
+    accent: 'text-violet-400 border-violet-500/25 bg-violet-500/10',
+    glow: 'from-violet-500/20',
   },
   users: {
     icon: Users,
-    accent: 'text-cyan-400 border-cyan-500/25 bg-cyan-500/10',
-    glow: 'from-cyan-500/15',
+    accent: 'text-fuchsia-400 border-fuchsia-500/25 bg-fuchsia-500/10',
+    glow: 'from-fuchsia-500/20',
   },
   conversion: {
     icon: TrendingUp,
-    accent: 'text-violet-400 border-violet-500/25 bg-violet-500/10',
-    glow: 'from-violet-500/15',
+    accent: 'text-indigo-400 border-indigo-500/25 bg-indigo-500/10',
+    glow: 'from-indigo-500/20',
   },
   aov: {
     icon: ShoppingCart,
     accent: 'text-amber-400 border-amber-500/25 bg-amber-500/10',
-    glow: 'from-amber-500/15',
+    glow: 'from-amber-500/20',
   },
 };
 
@@ -59,7 +59,7 @@ function Sparkline({ data, isUp }) {
         ` L ${coords[coords.length - 1].x.toFixed(1)} ${height} Z`
       : '';
 
-  const strokeColor = isUp ? '#10b981' : '#f43f5e';
+  const strokeColor = isUp ? '#8b5cf6' : '#f43f5e';
   const last = coords[coords.length - 1];
 
   return (

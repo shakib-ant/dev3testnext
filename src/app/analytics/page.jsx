@@ -82,7 +82,7 @@ export default function AnalyticsPage() {
               <div className="mt-3.5 h-1.5 w-full overflow-hidden rounded-full bg-muted">
                 <div
                   style={{ width: `${step.pct}%` }}
-                  className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-cyan-400"
+                  className="h-full rounded-full bg-gradient-to-r from-violet-500 to-fuchsia-400"
                 />
               </div>
             </div>

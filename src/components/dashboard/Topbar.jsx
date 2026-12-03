@@ -64,7 +64,7 @@ export default function Topbar() {
 
         <div className="flex items-center gap-2.5">
           <span className="hidden text-xs font-medium text-muted-foreground sm:inline">
-            PulseGrid
+            NexaPulse
           </span>
           <span className="hidden text-xs text-muted-foreground/40 sm:inline">
             /
@@ -187,15 +187,15 @@ export default function Topbar() {
 
         {/* Profile Pill */}
         <div className="ml-1 flex items-center gap-2.5 rounded-xl border border-border bg-card/90 py-1 pl-1.5 pr-3">
-          <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-emerald-400 to-cyan-500 font-display text-xs font-bold text-slate-950">
-            DS
+          <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-violet-500 to-fuchsia-500 font-display text-xs font-bold text-white">
+            AM
           </div>
           <div className="hidden text-left md:block">
             <p className="text-xs font-semibold leading-none text-foreground">
-              Dr. Samdani
+              Alex Mercer
             </p>
             <p className="mt-0.5 font-mono text-[10px] leading-none text-muted-foreground">
-              Admin
+              Executive
             </p>
           </div>
         </div>

@@ -76,7 +76,7 @@ export default function RevenueChart({ series, range }) {
   const activePoint = hoveredIdx !== null ? points[hoveredIdx] : null;
   const colWidth = series.length > 1 ? plotW / (series.length - 1) : plotW;
 
-  const strokeColor = metric === 'revenue' ? '#10b981' : '#06b6d4';
+  const strokeColor = metric === 'revenue' ? '#8b5cf6' : '#ec4899';
 
   return (
     <div className="surface-card flex flex-col justify-between p-5">

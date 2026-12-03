@@ -15,7 +15,7 @@ export default function DashboardShell({ children }) {
 
       <div className="relative flex min-w-0 flex-1 flex-col">
         {/* Ambient top gradient aura */}
-        <div className="pointer-events-none absolute inset-x-0 top-0 h-72 bg-gradient-to-b from-primary/8 via-cyan-500/[0.03] to-transparent" />
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-72 bg-gradient-to-b from-primary/10 via-fuchsia-500/[0.04] to-transparent" />
 
         <Topbar />
 
