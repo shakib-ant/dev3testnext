@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 224 38% 4.5%;
+    --foreground: 210 20% 98%;
+    --card: 224 30% 7.2%;
+    --card-foreground: 210 20% 98%;
+    --popover: 224 30% 9%;
+    --popover-foreground: 210 20% 98%;
+    --primary: 158 82% 42%;
+    --primary-foreground: 160 100% 98%;
+    --secondary: 222 22% 13%;
+    --secondary-foreground: 210 20% 96%;
+    --muted: 222 22% 12%;
+    --muted-foreground: 215 16% 62%;
+    --accent: 222 22% 15%;
+    --accent-foreground: 210 20% 98%;
+    --destructive: 0 72% 54%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 222 20% 14.5%;
+    --input: 222 20% 16%;
+    --ring: 158 82% 42%;
+    --radius: 1rem;
+  }
+
+  .light {
+    --background: 214 32% 96.5%;
+    --foreground: 224 32% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 224 32% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 32% 10%;
+    --primary: 160 84% 34%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 214 22% 93%;
+    --secondary-foreground: 224 26% 16%;
+    --muted: 214 22% 94%;
+    --muted-foreground: 215 16% 42%;
+    --accent: 214 22% 91%;
+    --accent-foreground: 224 26% 14%;
+    --destructive: 0 84% 56%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 20% 88%;
+    --input: 214 20% 88%;
+    --ring: 160 84% 34%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased selection:bg-primary/25 selection:text-foreground;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+  }
+}
+
+/* Subtle telemetry dot-grid canvas */
+.bg-telemetry-grid {
+  background-image: radial-gradient(
+    hsl(var(--border) / 0.55) 1px,
+    transparent 1px
+  );
+  background-size: 24px 24px;
+}
+
+/* Elevated card surface with subtle top specular highlight */
+.surface-card {
+  @apply rounded-2xl border border-border/90 bg-card/90 backdrop-blur-md;
+  box-shadow:
+    inset 0 1px 0 0 hsl(0 0% 100% / 0.04),
+    0 10px 30px -15px hsl(224 50% 2% / 0.35);
+}
+
+.light .surface-card {
+  box-shadow:
+    inset 0 1px 0 0 hsl(0 0% 100% / 0.8),
+    0 8px 24px -12px hsl(220 30% 60% / 0.18);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
